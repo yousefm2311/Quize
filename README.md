@@ -1,16 +1,42 @@
-# quize
+# Quiz App
 
-A new Flutter project.
+A Flutter quiz application focused on question flows, answer selection, and simple interactive learning screens.
+
+## Status
+
+Public learning project.
+
+## Features
+
+- Quiz question flow
+- Answer selection UI
+- Score/result workflow foundation
+- Simple Flutter app structure
+
+## Tech Stack
+
+- Flutter
+- Dart
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/yousefm2311/Quize.git
+cd Quize
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+Add quiz screenshots before sharing this repository.
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```md
+![Quiz screen](docs/screenshots/quiz.png)
+```
+
+## Author
+
+Yousef Mohamed
+
+- GitHub: https://github.com/yousefm2311
